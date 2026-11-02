@@ -6,7 +6,7 @@ import * as crypto from 'crypto';
 import { PrismaService } from '../../config/prisma.service';
 import { LoginDto } from './dto/login.dto';
 import { RefreshTokenDto } from './dto/refresh-token.dto';
-import { User } from '@prisma/client';
+import { User } from '../../generated/prisma/client';
 
 @Injectable()
 export class AuthService {

@@ -1,5 +1,5 @@
 import { Injectable, NotFoundException } from '@nestjs/common';
-import { Prisma } from '@prisma/client';
+import { Prisma } from '../../generated/prisma/client';
 import { CONTACTS_PAGE_SIZE } from '../../common/constants/pagination.constants';
 import { ContactStatusFilter } from '../../common/enums/contact-status-filter.enum';
 import { PrismaService } from '../../config/prisma.service';

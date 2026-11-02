@@ -1,5 +1,5 @@
 import { ConflictException, Injectable, NotFoundException } from '@nestjs/common';
-import { Prisma } from '@prisma/client';
+import { Prisma } from '../../generated/prisma/client';
 import * as bcrypt from 'bcryptjs';
 import { USERS_PAGE_SIZE } from '../../common/constants/pagination.constants';
 import { UserRoleFilter } from '../../common/enums/user-role-filter.enum';

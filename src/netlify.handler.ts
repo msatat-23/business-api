@@ -3,8 +3,8 @@ import { ExpressAdapter } from '@nestjs/platform-express';
 import type { Handler } from '@netlify/functions';
 import express from 'express';
 import serverless from 'serverless-http';
-import { AppModule } from '../../src/app.module';
-import { configureApp } from '../../src/app.factory';
+import { AppModule } from './app.module';
+import { configureApp } from './app.factory';
 
 const FN_PREFIX = '/.netlify/functions/api';
 

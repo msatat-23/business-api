@@ -65,6 +65,7 @@ export function configureApp(app: INestApplication, opts: { serverless?: boolean
   const swaggerUiVersion = '5.17.14';
   const cdn = `https://cdn.jsdelivr.net/npm/swagger-ui-dist@${swaggerUiVersion}`;
   SwaggerModule.setup('api', app, document, {
+    jsonDocumentUrl: 'api/openapi.json',
     customCssUrl: `${cdn}/swagger-ui.css`,
     customJs: [`${cdn}/swagger-ui-bundle.js`, `${cdn}/swagger-ui-standalone-preset.js`],
   });

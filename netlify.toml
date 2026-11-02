@@ -1,16 +1,14 @@
 [build]
-  command = "npx prisma generate && npx prisma migrate deploy"
+  command = "npx prisma generate && npx prisma migrate deploy && npm run build"
   publish = "public"
+
+[build.environment]
+  NODE_VERSION = "22"
 
 [functions]
   directory = "netlify/functions"
-  node_bundler = "esbuild"
-  external_node_modules = ["@prisma/client", ".prisma/client", "prisma"]
-  included_files = [
-    "node_modules/.prisma/client/**",
-    "node_modules/@prisma/client/**",
-    "prisma/schema.prisma"
-  ]
+  node_bundler = "nft"
+  included_files = ["dist/**"]
 
 # Send everything under /api to the single NestJS function
 [[redirects]]
